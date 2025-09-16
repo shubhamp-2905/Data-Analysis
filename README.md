@@ -8,19 +8,24 @@ This repository contains an exploratory data analysis (EDA) and visualizations f
 
 ## Sample Graphs (screenshots)
 Top 10 Run Scorers (horizontal bar):
-![Top10 Runs](images/top10_runs_bar.png)
+<img width="1410" height="814" alt="image" src="https://github.com/user-attachments/assets/4ecfb050-3d79-424e-a3d7-b66508d84312" />
+
 
 Distribution of Runs:
-![Runs Distribution](images/runs_distribution_hist.png)
+<img width="1421" height="697" alt="image" src="https://github.com/user-attachments/assets/85896c98-1781-4743-b678-98959bb94347" />
+
 
 Batting Average by Team (boxplot):
-![AVG by Team](images/avg_by_team_boxplot.png)
+<img width="1401" height="690" alt="image" src="https://github.com/user-attachments/assets/9d97294c-8ffa-4bd4-ab5f-c1376dc5d60e" />
+
 
 Runs vs Strike Rate (scatter + regression):
-![Runs vs SR](images/runs_vs_sr_scatter.png)
+<img width="1397" height="693" alt="image" src="https://github.com/user-attachments/assets/8993a51d-5d9e-4083-b6bd-9f79e08723cd" />
+
 
 Correlation matrix:
-![Correlation](images/corr_heatmap.png)
+<img width="1261" height="811" alt="image" src="https://github.com/user-attachments/assets/cca0d1e3-921f-4316-9caf-b8072cb764f2" />
+
 
 ## How to run
 1. Open the notebook `ipl2025_batters_analysis.ipynb` in JupyterLab or Jupyter Notebook.
