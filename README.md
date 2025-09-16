@@ -4,8 +4,7 @@ This repository contains an exploratory data analysis (EDA) and visualizations f
 
 ## Files
 - `ipl2025_batters_analysis.ipynb` — Jupyter notebook with Seaborn & Matplotlib visualizations and commentary.
-- `34eb2149-6d5d-4a03-88d8-8790fc27791c.csv` — the dataset (CSV).
-- `images/` — sample screenshots of plots (generated here using Matplotlib for compatibility).
+- `IPL2025Batters.csv` — the dataset (CSV).
 
 ## Sample Graphs (screenshots)
 Top 10 Run Scorers (horizontal bar):
